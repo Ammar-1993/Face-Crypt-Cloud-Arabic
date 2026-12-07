@@ -5,7 +5,7 @@
 ### A cloud-based, passwordless biometric authentication system — powered by AI, secured by cryptography.
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://face-crypt-cloud-184918603595.us-central1.run.app/)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.1.x-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%7C%20Storage-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
@@ -87,7 +87,7 @@ A smooth, trustworthy transition modal upon successful admin login, featuring a 
 
 | Category | Technologies |
 |---|---|
-| **Backend** | Python 3.10+, Flask 3.1, Waitress (production WSGI server) |
+| **Backend** | Python 3.11+, Flask 3.1, Waitress (production WSGI server) |
 | **AI & Image Processing** | `face_recognition`, `dlib`, `opencv-python-headless`, `onnxruntime` (MiniFASNetV2 — Apache 2.0), `Pillow`, `NumPy` |
 | **Frontend Client-Side AI** | MediaPipe Tasks Vision (CDN) — real-time Face Mesh, Blendshapes for active liveness challenges |
 | **Database & Cloud** | Google Firebase (Cloud Firestore & Cloud Storage) |
